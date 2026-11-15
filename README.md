@@ -119,13 +119,14 @@ it to DRB@danbarton.me) before launch. For in-page submissions, point the
 
 ## Shop link
 
-The **Shop** link (last item in the menu, and in the footer) is a placeholder:
-`https://shop-url-here.fourthwall.com`.
-Swap in Dan's Fourthwall shop URL across every site at once from the `Dan/`
-folder:
+The **Shop** link (last item in the menu, and in the footer) goes to Dan's
+Fourthwall shop: `https://and-satan-laughed-shop.fourthwall.com`.
+Every site in the network hard-codes the same URL (GRAMPS keeps it in
+`shop_url` in `_config.yml`). If it ever changes — say, to a custom domain —
+swap it across every site at once from the `Dan/` folder:
 
 ```bash
-grep -rl shop-url-here.fourthwall.com --include='*.html' --include='*.yml' --exclude-dir=node_modules . | xargs sed -i '' 's#https://shop-url-here.fourthwall.com#https://REAL-SHOP-URL#g'
+grep -rl and-satan-laughed-shop.fourthwall.com --include='*.html' --include='*.yml' --exclude-dir=node_modules . | xargs sed -i '' 's#https://and-satan-laughed-shop.fourthwall.com#https://NEW-SHOP-URL#g'
 ```
 
 ## Hosting
