@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
   <meta name="theme-color" content="#8B1A1A">
-  <link rel="stylesheet" href="css/styles.css?v=2026-11-03">
+  <link rel="stylesheet" href="css/styles.css?v=2026-11-26">
   <style>
     .page-hero {
       background: linear-gradient(160deg, var(--cream) 0%, var(--cream-dark) 100%);
@@ -74,6 +74,11 @@
       max-width: 560px;
       margin: 0 auto;
     }
+    /* A group with one photo so far: center it instead of leaving it in the first column. */
+    .gallery-grid.is-single {
+      grid-template-columns: minmax(0, 360px);
+      justify-content: center;
+    }
     .gallery-note {
       text-align: center;
       margin-top: 2.5rem;
@@ -125,6 +130,25 @@
 
   <section class="gallery-section">
     <div class="container">
+      <!-- Groups newest first. Dan's first photo from the event, texted Nov 20
+           (original in ../_incoming/2026-11-20-north-pole-photo/). Drop is-single
+           from the grid once there are more. -->
+      <div class="gallery-group" id="north-pole-experience">
+        <div class="gallery-heading">
+          <p class="eyebrow">This Season &bull; Downtown Jefferson, Georgia</p>
+          <h2>The North Pole Experience</h2>
+          <p>The first photo from Santa GRAMPS’s season at The North Pole Experience: matching pajamas, tickets in hand, and a seat beside Santa.</p>
+        </div>
+        <div class="gallery-grid is-single">
+          <div class="gallery-item has-photo">
+            <picture>
+              <source srcset="images/north-pole-experience-first-visit.webp" type="image/webp">
+              <img src="images/north-pole-experience-first-visit.jpg" alt="Santa GRAMPS in a gold-trimmed velvet suit, seated in a green armchair before red velvet curtains with three children in matching gingerbread pajamas holding their tickets" width="1000" height="1328" loading="lazy">
+            </picture>
+          </div>
+        </div>
+      </div>
+
       <!-- Photos Dan sent Nov 9 from the Nov 8 mini sessions (originals in ../_incoming/2026-11-09-dan-photos/). -->
       <div class="gallery-group" id="bearfoot-ranch">
         <div class="gallery-heading">

@@ -619,6 +619,35 @@ a.season-poster[href]:hover {
   margin-top: 1.5rem;
 }
 
+/* A photo from the event itself, under its text (the poster keeps the left column). */
+.season-photo {
+  margin: 2rem 0 0;
+  max-width: 340px;
+}
+
+.season-photo a {
+  display: block;
+  border: 3px solid var(--gold-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.season-photo a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 44px rgba(0,0,0,0.16);
+}
+
+.season-photo img { width: 100%; }
+
+.season-photo figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
 /* Bar above the header on every page while an event is coming up. */
 .event-bar {
   background: var(--red-deep);

@@ -56,7 +56,8 @@ keeps its text brand.
 | File                                | What                                         |
 | ----------------------------------- | -------------------------------------------- |
 | `images/santa-1…4.(webp/jpg)`       | Santa suit photos Dan sent Oct 19 (burst of 4). Off the pages since Nov 9 (the Gallery's "In the Suit" group was dropped — every photo is in the suit); `santa-1.jpg` is still the home page's link-preview image |
-| `images/north-pole-experience.*`    | The North Pole Experience poster (home page) |
+| `images/north-pole-experience.*`    | The North Pole Experience poster (home page) — keep it up: its QR code is how people buy tickets |
+| `images/north-pole-experience-first-visit.*` | Dan's first photo from The North Pole Experience (texted Nov 20, 2026; original in `../_incoming/2026-11-20-north-pole-photo/`). Under the event's text on the home page (`.season-photo`) and in the Gallery's North Pole Experience group |
 | `images/bearfoot-ranch-*.(webp/jpg)` | 10 photos from the Bearfoot Ranch mini sessions, Nov 8, 2026 (Dan, Nov 9), 1000×1500, metadata stripped — see below |
 | `media/santa-hello.mp4`             | 1.6 s clip from Oct 19, plays muted on loop  |
 | `images/santa-hello-poster.jpg`     | First frame of that clip                     |
