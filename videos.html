@@ -81,6 +81,61 @@
       margin-left: auto;
       margin-right: auto;
     }
+    /* Featured video above the grid: a vertical (9:16) social clip beside its story. */
+    .video-feature {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 3.5rem;
+      align-items: center;
+      max-width: 940px;
+      margin: 0 auto var(--space-xl);
+      scroll-margin-top: 110px; /* clear the sticky header when linked to */
+    }
+    .video-feature-player {
+      width: 320px;
+      max-width: 100%;
+      aspect-ratio: 9/16;
+      border: 3px solid var(--gold-light);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      background: var(--black);
+    }
+    .video-feature-player iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-feature .eyebrow {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 0.6rem;
+    }
+    .video-feature h2 { color: var(--red); margin-bottom: 1rem; }
+    .video-feature blockquote {
+      margin: 1.75rem 0 0.4rem;
+      padding-left: 1.25rem;
+      border-left: 4px solid var(--gold);
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-style: italic;
+      line-height: 1.45;
+      color: var(--text);
+    }
+    .video-feature .translation {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      padding-left: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    @media (max-width: 800px) {
+      .video-feature { grid-template-columns: 1fr; gap: 2rem; }
+      .video-feature-player { margin: 0 auto; }
+    }
   </style>
 </head>
 <body>
@@ -123,6 +178,27 @@
 
   <section class="videos-section">
     <div class="container">
+      <!-- Dan (Dec 1): a Spanish-language review he wants kept on the site year-round.
+           Facebook's own embed of Atlanta Habla Español's public reel; details and the
+           full caption are in ../_incoming/2026-12-01-atlanta-habla-espanol-review.md. -->
+      <article class="video-feature" id="atlanta-habla-espanol">
+        <div class="video-feature-player">
+          <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1114927824710706%2F&amp;show_text=false&amp;width=320&amp;t=0" width="320" height="569" title="Atlanta Habla Español’s video review of The North Pole Experience, in Spanish" loading="lazy" scrolling="no" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"></iframe>
+        </div>
+        <div class="video-feature-text">
+          <p class="eyebrow">En Español &bull; Atlanta Habla Español</p>
+          <h2>The North Pole Experience, Reviewed</h2>
+          <p>
+            Atlanta Habla Español visited The North Pole Experience in downtown Jefferson and shared it
+            with their Spanish-speaking audience: the golden ticket, the train ride to the North Pole,
+            and a visit with Santa GRAMPS in his workshop.
+          </p>
+          <blockquote lang="es">“De esos momentos que se convierten en recuerdos para toda la vida.”</blockquote>
+          <p class="translation">“One of those moments that become memories for a lifetime.”</p>
+          <a href="https://www.facebook.com/reel/1114927824710706/" target="_blank" rel="noopener" class="btn btn-outline">Watch on Facebook</a>
+        </div>
+      </article>
+
       <div class="videos-grid">
         <div class="video-card">
           <div class="video-placeholder has-video">

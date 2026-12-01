@@ -60,6 +60,7 @@ keeps its text brand.
 | `images/north-pole-experience-first-visit.*` | Dan's first photo from The North Pole Experience (texted Nov 20, 2026; original in `../_incoming/2026-11-20-north-pole-photo/`). Under the event's text on the home page (`.season-photo`) and in the Gallery's North Pole Experience group |
 | `images/bearfoot-ranch-*.(webp/jpg)` | 10 photos from the Bearfoot Ranch mini sessions, Nov 8, 2026 (Dan, Nov 9), 1000×1500, metadata stripped — see below |
 | `media/santa-hello.mp4`             | 1.6 s clip from Oct 19, plays muted on loop  |
+| Videos page `#atlanta-habla-espanol` | Atlanta Habla Español's Spanish-language video review of The North Pole Experience (Dan, Dec 1: keep it year-round). Facebook's own embed of their public reel (`facebook.com/reel/1114927824710706`), not a copy; the home page's North Pole entry links to it in both states. If the reel is ever taken down the embed goes blank — swap the block for a link or remove it. Record: `../_incoming/2026-12-01-atlanta-habla-espanol-review.md` |
 | `images/santa-hello-poster.jpg`     | First frame of that clip                     |
 | `pdf/Santa_GRAMPS_Engagement_Agreement.pdf` | The locked agreement from Dan's template |
 
