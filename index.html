@@ -21,6 +21,38 @@
   <meta name="theme-color" content="#8B1A1A">
   <link rel="stylesheet" href="css/styles.css?v=2026-11-26">
   <script type="application/ld+json">
+  [
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The North Pole Experience",
+    "description": "An immersive indoor Christmas train journey to the North Pole and a visit with Santa GRAMPS in Santa's workshop, in downtown Jefferson, Georgia.",
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-23",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "image": "https://santagramps.com/images/north-pole-experience-first-visit.jpg",
+    "location": {
+      "@type": "Place",
+      "name": "The North Pole Experience",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "18 S Public Square",
+        "addressLocality": "Jefferson",
+        "addressRegion": "GA",
+        "postalCode": "30549",
+        "addressCountry": "US"
+      }
+    },
+    "performer": { "@type": "Person", "name": "Santa GRAMPS", "url": "https://santagramps.com/" },
+    "organizer": { "@type": "Organization", "name": "The North Pole Experience", "url": "https://www.facebook.com/TheNorthPoleExperienceGA" },
+    "offers": {
+      "@type": "Offer",
+      "price": "32.99",
+      "priceCurrency": "USD",
+      "url": "https://revivalhalltaproom.ticketspice.com/the-north-pole-experience-"
+    }
+  },
   {
     "@context": "https://schema.org",
     "@type": "Event",
@@ -52,14 +84,15 @@
       "url": "https://ryandavisphotography.hbportal.co/public/6ab071def3bb0f539a860da8"
     }
   }
+  ]
   </script>
 </head>
 <body>
 
   <!-- EVENT BAR — hidden in the HTML; main.js shows it until data-ends. -->
-  <div class="event-bar" data-ends="2026-11-08T17:30:00-05:00" hidden>
+  <div class="event-bar" data-ends="2026-12-23T23:59:00-05:00" hidden>
     <div class="container">
-      <a href="index.html#bearfoot-ranch"><strong>Sunday, Nov 8:</strong> Santa Mini Photo Sessions with Santa GRAMPS at Bearfoot Ranch <span>Reserve a session&nbsp;&rarr;</span></a>
+      <a href="index.html#north-pole-experience"><strong>Now through Dec 23:</strong> Santa GRAMPS at The North Pole Experience in downtown Jefferson <span>Get tickets&nbsp;&rarr;</span></a>
     </div>
   </div>
 
@@ -135,6 +168,65 @@
       </div>
 
       <div class="season-list">
+        <!-- Dan (Dec 1): keep this up year-round; once the season ends it becomes a past
+             appearance. Season dates are from the ticket site (Nov 12 – Dec 23, 2026).
+             It comes first so that, once both are past, the newer one stays on top. -->
+        <article class="season-grid season-event" id="north-pole-experience" data-ends="2026-12-23T23:59:00-05:00">
+          <!-- During the season the poster keeps the left column (its QR code sells tickets);
+               afterwards Dan's photo takes its place. -->
+          <div class="season-poster" data-when="upcoming">
+            <picture>
+              <source srcset="images/north-pole-experience.webp" type="image/webp">
+              <img src="images/north-pole-experience.jpg" alt="Poster for The North Pole Experience in downtown Jefferson — a magical train ride, winter wonderland scenery, a visit with Santa Claus, Santa's workshop, and hot cocoa. Get your tickets today." loading="lazy">
+            </picture>
+          </div>
+          <a class="season-poster" href="gallery.html#north-pole-experience" data-when="past" hidden>
+            <picture>
+              <source srcset="images/north-pole-experience-first-visit.webp" type="image/webp">
+              <img src="images/north-pole-experience-first-visit.jpg" alt="Santa GRAMPS in a gold-trimmed velvet suit, seated in a green armchair before red velvet curtains with three children in matching gingerbread pajamas holding their tickets" width="1000" height="1328" loading="lazy">
+            </picture>
+          </a>
+          <div class="season-text">
+            <p class="season-eyebrow" data-when="upcoming">Now through December 23 &bull; Downtown Jefferson, Georgia</p>
+            <p class="season-eyebrow" data-when="past" hidden>Past Appearance &bull; Christmas 2026</p>
+            <h3>The North Pole Experience</h3>
+            <p data-when="upcoming">
+              This Christmas, Santa GRAMPS is the Santa waiting at The North Pole Experience in downtown Jefferson —
+              a magical train ride through a winter wonderland, Santa's workshop, hot cocoa, and a visit with Santa himself.
+            </p>
+            <p data-when="past" hidden>
+              For Christmas 2026, Santa GRAMPS was the Santa at The North Pole Experience in downtown Jefferson, Georgia —
+              where families rode an immersive Christmas train to the North Pole, met Santa in his workshop,
+              and every child went home with a gift from Santa.
+            </p>
+            <dl class="event-details" data-when="upcoming">
+              <dt>Season</dt>
+              <dd>November 12 – December 23, 2026</dd>
+              <dt>Where</dt>
+              <dd><a href="https://www.google.com/maps/search/?api=1&query=18+S+Public+Square+Jefferson+GA+30549" target="_blank" rel="noopener">18 S Public Square, Jefferson, GA 30549</a></dd>
+              <dt>Tickets</dt>
+              <dd>Sold by The North Pole Experience for a reserved train time — every guest needs one. Arrive 30 minutes early.</dd>
+            </dl>
+            <div class="season-actions">
+              <a href="https://revivalhalltaproom.ticketspice.com/the-north-pole-experience-" target="_blank" rel="noopener" class="btn btn-primary" data-when="upcoming" data-booking>Get Tickets</a>
+              <a href="gallery.html#north-pole-experience" class="btn btn-primary" data-when="past" hidden>See the Photos</a>
+              <a href="https://www.facebook.com/TheNorthPoleExperienceGA" target="_blank" rel="noopener" class="btn btn-outline">Follow on Facebook</a>
+              <a href="book.html" class="btn btn-outline" data-when="past" hidden>Book Santa GRAMPS for Your Own Event</a>
+            </div>
+            <!-- Dan's first photo from the event (texted Nov 20), under the text while the
+                 poster has the left column. -->
+            <figure class="season-photo" data-when="upcoming">
+              <a href="gallery.html#north-pole-experience">
+                <picture>
+                  <source srcset="images/north-pole-experience-first-visit.webp" type="image/webp">
+                  <img src="images/north-pole-experience-first-visit.jpg" alt="Santa GRAMPS in a gold-trimmed velvet suit, seated in a green armchair before red velvet curtains with three children in matching gingerbread pajamas holding their tickets" width="1000" height="1328" loading="lazy">
+                </picture>
+              </a>
+              <figcaption>One of the first families to visit Santa GRAMPS at The North Pole Experience.</figcaption>
+            </figure>
+          </div>
+        </article>
+
         <article class="season-grid season-event" id="bearfoot-ranch" data-ends="2026-11-08T17:30:00-05:00">
           <!-- Dan's photos from the day (sent Nov 9) replaced Bearfoot's flyer, whose Santa wasn't him. -->
           <a class="season-poster" href="gallery.html#bearfoot-ranch">
@@ -172,40 +264,6 @@
               <a href="gallery.html#bearfoot-ranch" class="btn btn-primary" data-when="past" hidden>See Photos from the Day</a>
               <a href="book.html" class="btn btn-outline" data-when="past" hidden>Book Santa GRAMPS for Your Own Event</a>
             </div>
-          </div>
-        </article>
-
-        <article class="season-grid season-event" id="north-pole-experience">
-          <div class="season-poster">
-            <picture>
-              <source srcset="images/north-pole-experience.webp" type="image/webp">
-              <img src="images/north-pole-experience.jpg" alt="Poster for The North Pole Experience in downtown Jefferson — a magical train ride, winter wonderland scenery, a visit with Santa Claus, Santa's workshop, and hot cocoa. Get your tickets today." loading="lazy">
-            </picture>
-          </div>
-          <div class="season-text">
-            <p class="season-eyebrow">Downtown Jefferson, Georgia</p>
-            <h3>The North Pole Experience</h3>
-            <p>
-              This Christmas, Santa GRAMPS is the Santa waiting at The North Pole Experience in downtown Jefferson —
-              a magical train ride through a winter wonderland, Santa's workshop, hot cocoa, and a visit with Santa himself.
-            </p>
-            <p>
-              Tickets are sold by The North Pole Experience. Scan the code on the poster to get yours.
-            </p>
-            <div class="season-actions">
-              <a href="book.html" class="btn btn-outline">Book Santa GRAMPS for Your Own Event</a>
-            </div>
-            <!-- Dan's first photo from the event (texted Nov 20). The poster keeps the
-                 left column because its QR code is how people buy tickets. -->
-            <figure class="season-photo">
-              <a href="gallery.html#north-pole-experience">
-                <picture>
-                  <source srcset="images/north-pole-experience-first-visit.webp" type="image/webp">
-                  <img src="images/north-pole-experience-first-visit.jpg" alt="Santa GRAMPS in a gold-trimmed velvet suit, seated in a green armchair before red velvet curtains with three children in matching gingerbread pajamas holding their tickets" width="1000" height="1328" loading="lazy">
-                </picture>
-              </a>
-              <figcaption>One of the first families to visit Santa GRAMPS at The North Pole Experience.</figcaption>
-            </figure>
           </div>
         </article>
       </div>

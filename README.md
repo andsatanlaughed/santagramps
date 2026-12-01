@@ -110,6 +110,20 @@ photos from the day (Nov 9); the flyer, whose Santa wasn't Dan, was swapped for
 and the past copy gained a "See Photos from the Day" button. The original flyer
 is still in `../_incoming/bearfoot-ranch-santa-sessions-flyer.jpg`.
 
+The North Pole Experience (downtown Jefferson, Nov 12 – Dec 23, 2026; dates
+from its ticket site) is listed first, ending `2026-12-23T23:59:00-05:00`. Dan
+asked (Dec 1) for it to stay on the site year-round as a past appearance, linked
+to its Facebook page (`facebook.com/TheNorthPoleExperienceGA`). Until it ends:
+the poster (its QR code sells tickets) in the left column, a **Get Tickets**
+button to `revivalhalltaproom.ticketspice.com/the-north-pole-experience-`, and
+Dan's photo under the text. Afterwards: Dan's photo replaces the poster, the
+ticket link and season details hide, and **See the Photos**, **Follow on
+Facebook** and **Book** remain. Its bar is the one on every page now (it
+replaced Bearfoot's expired bar), and both events are in the home page's JSON-LD.
+
+Past events sort below upcoming ones but keep their order among themselves, so
+put the newest appearance first in the HTML.
+
 ## Forms
 
 Both forms use `action="mailto:drb@santagramps.com"` as Dan designed them, which
