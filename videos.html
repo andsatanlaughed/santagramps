@@ -132,6 +132,65 @@
       padding-left: 1.25rem;
       margin-bottom: 1.75rem;
     }
+    /* Instagram reels about an event, shown with Instagram's own embeds.
+       Its iframes are at least 326px wide, so the cards are too. */
+    .social-group {
+      margin-bottom: var(--space-xl);
+      scroll-margin-top: 110px; /* clear the sticky header when linked to */
+    }
+    .social-heading {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .social-heading .eyebrow {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 0.5rem;
+    }
+    .social-heading h2 { color: var(--red); margin-bottom: 0.5rem; }
+    .social-heading p:last-child {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(326px, 1fr));
+      gap: 2rem;
+      align-items: start;
+    }
+    .social-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--gold);
+      overflow: hidden;
+    }
+    .social-card .instagram-media {
+      margin: 0 !important;
+      max-width: none !important;
+      width: 100% !important;
+    }
+    .social-card-info { padding: 1rem 1.25rem 1.35rem; }
+    .social-card-info h3 {
+      color: var(--red);
+      font-size: 1.15rem;
+      margin-bottom: 0.15rem;
+    }
+    .social-card-info .handle {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      margin-bottom: 0.45rem;
+    }
+    .social-card-info p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
     @media (max-width: 800px) {
       .video-feature { grid-template-columns: 1fr; gap: 2rem; }
       .video-feature-player { margin: 0 auto; }
@@ -178,6 +237,69 @@
 
   <section class="videos-section">
     <div class="container">
+      <!-- Dan (Dec 1): Instagram reels about The North Pole Experience; he wants them up, and
+           "mostly English". Instagram's own embeds (blockquotes + embed.js at the end of the
+           page). Links and handles: ../_incoming/2026-12-01-north-pole-instagram-reels.md. -->
+      <section class="social-group" id="north-pole-videos">
+        <div class="social-heading">
+          <p class="eyebrow">Christmas 2026 &bull; On Instagram</p>
+          <h2>The North Pole Experience</h2>
+          <p>Families and local creators shared their visits to The North Pole Experience in downtown Jefferson, Santa GRAMPS’s home for Christmas 2026.</p>
+        </div>
+        <div class="social-grid">
+          <article class="social-card">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgVDtEFvP7P/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; margin:0; padding:0; min-width:326px; width:100%;">
+              <a href="https://www.instagram.com/reel/DgVDtEFvP7P/" target="_blank" rel="noopener">Watch The North Pole Experience’s video on Instagram</a>
+            </blockquote>
+            <div class="social-card-info">
+              <h3>The North Pole Experience</h3>
+              <p class="handle">@thenorthpoleexperiencega</p>
+              <p>The train ride to the North Pole and a visit to Santa’s workshop, from the team that runs it.</p>
+            </div>
+          </article>
+          <article class="social-card">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgTVmyHId0p/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; margin:0; padding:0; min-width:326px; width:100%;">
+              <a href="https://www.instagram.com/reel/DgTVmyHId0p/" target="_blank" rel="noopener">Watch Taylor McCoy’s video on Instagram</a>
+            </blockquote>
+            <div class="social-card-info">
+              <h3>Taylor McCoy</h3>
+              <p class="handle">@taylormccoyproperties</p>
+              <p>Golden tickets, reindeer food, games with the elves and a visit with Santa. Her family’s verdict: 10/10.</p>
+            </div>
+          </article>
+          <article class="social-card">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgSlNm-x_rZ/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; margin:0; padding:0; min-width:326px; width:100%;">
+              <a href="https://www.instagram.com/reel/DgSlNm-x_rZ/" target="_blank" rel="noopener">Watch Jose Campos’s video on Instagram</a>
+            </blockquote>
+            <div class="social-card-info">
+              <h3>Jose Campos</h3>
+              <p class="handle">@dadmodejose</p>
+              <p>He came for the train ride; Noah came to fist-bump Santa. Captioned in English and Spanish.</p>
+            </div>
+          </article>
+          <article class="social-card">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgJHOD4ht-Q/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; margin:0; padding:0; min-width:326px; width:100%;">
+              <a href="https://www.instagram.com/reel/DgJHOD4ht-Q/" target="_blank" rel="noopener">Watch Kaia Isbell’s video on Instagram</a>
+            </blockquote>
+            <div class="social-card-info">
+              <h3>Kaia Isbell</h3>
+              <p class="handle">@northmetroeateries</p>
+              <p>Hot cocoa, the train ride and Santa, with her niece and nephew. A sponsored post.</p>
+            </div>
+          </article>
+          <article class="social-card">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgIAkqhzDk1/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; margin:0; padding:0; min-width:326px; width:100%;">
+              <a href="https://www.instagram.com/reel/DgIAkqhzDk1/" target="_blank" rel="noopener">Watch Haley Keeney’s video on Instagram</a>
+            </blockquote>
+            <div class="social-card-info">
+              <h3>Haley Keeney</h3>
+              <p class="handle">@hay_bernyay</p>
+              <p>Crafts, holiday drinks and the train ride to Santa — one for the family’s Christmas bucket list.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <!-- Dan (Dec 1): a Spanish-language review he wants kept on the site year-round.
            Facebook's own embed of Atlanta Habla Español's public reel; details and the
            full caption are in ../_incoming/2026-12-01-atlanta-habla-espanol-review.md. -->
@@ -271,5 +393,6 @@
   </footer>
 
   <script src="js/main.js?v=2026-11-03"></script>
+  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
